@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SchemaScout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="--accent:#a63f18;--glow:#ffb482">
+<header>
+  <nav><b><i>{}</i>SchemaScout</b><span>SOFTWARE ENGINEERING</span></nav>
+  <h1>Catch data drift</h1>
+  <p>Learn a schema from sample records and trace changes in a new batch to individual fields.</p>
+</header>
+<main>
+  <aside><h2>Record batches</h2>
+<label>Reference · JSON array<textarea id="base" rows="8" maxlength="50000" spellcheck="false"></textarea></label>
+<label>Incoming · JSON array<textarea id="incoming" rows="8" maxlength="50000" spellcheck="false"></textarea></label>
+<label>Unknown fields<select id="policy"><option value="strict">Report additions</option><option value="open">Allow additions</option></select></label>
+<button id="audit" class="primary">Audit records →</button>
+<div class="row"><button id="reset">Example</button><button id="good">Try valid data</button></div>
+
+    <p id="notice" role="alert"></p>
+  </aside>
+  <section aria-label="Results">
+<div class="stats" id="metrics"></div>
+<h2>Validation report</h2>
+<div id="findings"></div>
+<div class="row"><button id="schema">Export schema</button><button id="report">Export report</button></div>
+<details open><summary>Inferred model · JSON Schema 2020-12</summary><pre id="preview"></pre></details>
+</section>
+</main>
+<footer>ASTRA LABS　 /　 LOCAL PROCESSING　 /　 24 DEC 2026</footer>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
