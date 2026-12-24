@@ -1,6 +1,14 @@
 # SchemaScout
 
-Infer a per-record JSON Schema from reference objects and audit a new batch for missing fields, extra fields and type changes.
+**Software engineering** · Learn a JSON Schema from one batch of records and spot changes in the next.
+
+![Validation report showing four issues in two records, including a missing nested name](./preview.png)
+
+**[Download app ZIP](https://github.com/bini804/SchemaScout/archive/refs/heads/main.zip)** · [Full-size preview](./preview.png) · [Tests](./test.cjs)
+
+Extract the ZIP and open `index.html` in a browser. The app runs offline.
+
+> **Try it** — Switch to **Allow additions**. The region warning disappears, while the three other issues remain.
 
 ## Run
 
